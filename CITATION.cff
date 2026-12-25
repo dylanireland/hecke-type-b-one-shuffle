@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The spectrum of the 1-shuffle element in the Hecke algebra of type B"
+type: software
+authors:
+  - family-names: Ireland
+    given-names: Dylan
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+abstract: >-
+  Ogievetsky and Petrova conjectured in 2017 a formula for the spectrum of the 1-shuffle element in the Hecke
+  algebra of type B with two parameters. This repository has a paper that proves the conjecture and finds all
+  multiplicities, and two programs that test the theorem and the steps of the proof for small n. Not peer
+  reviewed. The programs are under the MIT License. The paper and the text are under the Creative Commons
+  Attribution 4.0 International License (CC BY 4.0).
+keywords:
+  - Hecke algebra of type B
+  - cyclotomic Hecke algebra
+  - shuffle element
+  - spectrum
+  - Tsetlin library
