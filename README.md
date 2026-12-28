@@ -2,7 +2,7 @@
 
 By Dylan Ireland, December 2026. Not peer reviewed. Corrections are welcome: please open an issue.
 
-<!-- paper: add the Hexagon link here -->
+The paper is on Hexagon: [hexagon:2612.10446](https://hexagonmath.org/2612.10446).
 
 In 2017 O. Ogievetsky and V. Petrova conjectured a formula for the eigenvalues of a certain element of an
 algebra, which comes from a card shuffle [1]. The paper in this repository, [paper.tex](paper.tex), proves the

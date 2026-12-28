@@ -7,6 +7,7 @@ authors:
     given-names: Dylan
 version: 1.0.0
 date-released: 2026-12-24
+url: "https://hexagonmath.org/2612.10446"
 license: MIT
 abstract: >-
   Ogievetsky and Petrova conjectured in 2017 a formula for the spectrum of the 1-shuffle element in the Hecke
