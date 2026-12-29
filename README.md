@@ -82,7 +82,7 @@ by its simple modules, and tests the theorem for up to 7 cards, where the algebr
 counts the arrangements of up to 6 cards one by one and tests the other parts of the proof. Its last part tests
 the formula of the second open question below.
 
-Both programs run on GitHub after every change. They compute with whole numbers modulo the prime 2^61 - 1 and with
+They compute with whole numbers modulo the prime 2^61 - 1 and with
 random parameters, and they cover only small decks. That the statement holds for every n rests on the proof, which
 does not use them.
 
